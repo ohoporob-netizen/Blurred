@@ -1,0 +1,7 @@
+mss==9.0.1
+opencv-python==4.9.0.80
+pytesseract==0.3.10
+numpy==1.26.4
+pyyaml==6.0.1
+aiohttp==3.9.5
+pyvirtualcam==0.11.1
